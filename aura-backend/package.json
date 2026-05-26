@@ -1,0 +1,29 @@
+{
+  "name": "aura-backend",
+  "version": "1.0.0",
+  "description": "Aura wellness app — Node/Express/PostgreSQL backend",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev":     "nodemon server.js",
+    "start":   "node server.js",
+    "db:init": "psql $DATABASE_URL -f src/config/schema.sql"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-validator": "^7.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "passport": "^0.7.0",
+    "passport-google-oauth20": "^2.0.0",
+    "passport-local": "^1.0.0",
+    "pg": "^8.14.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
