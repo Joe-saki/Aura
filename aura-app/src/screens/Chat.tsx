@@ -61,7 +61,7 @@ export default function Chat({ profile, navigate }: { profile: UserProfile; navi
   return (
     <div className="chat-wrap">
       {/* Header */}
-      <div style={{ padding:'0 20px 14px', borderBottom:'1px solid var(--border2)', flexShrink:0, display:'flex', alignItems:'center', justifyContent:'space-between' }}>
+      <div className="chat-header-desktop" style={{ padding:'0 20px 14px', borderBottom:'1px solid var(--border2)', flexShrink:0, display:'flex', alignItems:'center', justifyContent:'space-between' }}>
         <div style={{ display:'flex', alignItems:'center', gap:12 }}>
           <div style={{ width:40, height:40, borderRadius:'50%', background:'linear-gradient(135deg,#4d7cfe,#818cf8)', display:'flex', alignItems:'center', justifyContent:'center', fontSize:18, boxShadow:'0 0 16px rgba(77,124,254,0.4)' }}>
             ✦
@@ -74,7 +74,7 @@ export default function Chat({ profile, navigate }: { profile: UserProfile; navi
             </div>
           </div>
         </div>
-        <div style={{ fontSize:11, color:'var(--muted2)', fontStyle:'italic', maxWidth:160, textAlign:'right', lineHeight:1.4 }}>
+        <div style={{ fontSize:11, color:'var(--muted2)', fontStyle:'italic', maxWidth:200, textAlign:'right', lineHeight:1.4 }}>
           Not a therapist — for support only
         </div>
       </div>
